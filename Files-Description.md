@@ -1,30 +1,29 @@
 **DeploymentController.vb**
-<br>
-The DeploymentController controls the players actions during the deployment phase.
+<p>The DeploymentController controls the players actions during the deployment phase.</p>
 
 **DiscoveryController.vb**
 <p>The battle phase is handles by the DiscoveryController.</p>
 
 **EndingGameController.vb**
-The EndingGameController is responsible for managing the interactions at the end of the game.
+<p>The EndingGameController is responsible for managing the interactions at the end of the game.</p>
 
 **GameController.vb**
-The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.
+<p>The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.</p>
 
 **GameResources**
-Resources of Battleship such as images, sounds, fonts, animations, bundles and panels.
+<p>Resources of Battleship such as images, sounds, fonts, animations, bundles and panels.</p>
 
 **GameState**
-The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
+<p>The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.</p>
 
 **HighScoreController**
-Controls displaying and collecting high score data.
+<p>Controls displaying and collecting high score data.</p>
 
 **MenuController**
-The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
+<p>The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.</p>
 
 **UtilityFunctions**
-This includes a number of utility methods for drawing and interacting with the Mouse.
+<p>This includes a number of utility methods for drawing and interacting with the Mouse.</p>
 
 **AIHardPlayer**
 AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
