@@ -1,4 +1,5 @@
 **DeploymentController.vb**
+<br>
 The DeploymentController controls the players actions during the deployment phase.
 
 **DiscoveryController.vb**
